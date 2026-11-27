@@ -1,0 +1,103 @@
+/* Meditrust onboarding styles */
+.meditrust-admin .meditrust-logo {
+  width:40px;
+  margin-bottom:20px;
+}
+.meditrust-admin h1 {
+  margin-bottom:0;
+}
+.meditrust-intro {
+  color:#666;
+  margin-top:5px;
+}
+.meditrust-columns {
+    display:flex;
+    gap:30px;
+    margin-top:20px;
+}
+.meditrust-column {
+    flex:1;
+}
+#meditrust-token-form input[type="text"]{
+  width:100%;
+  padding:12px;
+  border-radius:8px;
+  border:1px solid #ccc;
+  box-shadow:0 1px 3px rgba(0,0,0,0.1);
+}
+#meditrust-order-status{
+  width:100%;
+  padding:12px;
+  border-radius:8px;
+  border:1px solid #ccc;
+  box-shadow:0 1px 3px rgba(0,0,0,0.1);
+  margin-top:8px;
+}
+.meditrust-btn{
+    margin-top:10px;
+  padding:12px 20px;
+  border:none;
+  border-radius:25px;
+  background:#0073aa;
+  color:#fff;
+  cursor:pointer;
+}
+.meditrust-btn .spinner{
+  margin-left:8px;
+  float:none;
+}
+#meditrust-api-response{
+  margin-top:15px;
+}
+.meditrust-btn.secondary{
+  background:#ccc;
+  color:#333;
+}
+.meditrust-help p, .meditrust-help li{
+  color:#777;
+}
+#meditrust-setup-phase{
+  margin-top:20px;
+}
+#meditrust-toast{
+    position:fixed;
+  top:20px;
+  right:20px;
+  padding:12px 20px;
+  color:#fff;
+  border-radius:8px;
+  z-index:100000;
+  box-shadow:0 2px 6px rgba(0,0,0,0.2);
+}
+.meditrust-toast-success{background:#46b450;}
+.meditrust-toast-error{background:#dc3232;}
+.meditrust-preview-container{
+  background:#fff;
+  padding:10px;
+  border-radius:8px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+.meditrust-preview-frame{
+  width:100%;
+  height:100%;
+  border:0;
+  border-radius:8px;
+  min-height:480px;
+}
+.meditrust-external-link .dashicons{
+  margin-left:4px;
+  vertical-align:middle;
+}
+.meditrust-code-block{
+  background:#f5f5f5;
+  padding:10px;
+  border:1px solid #ddd;
+  border-radius:4px;
+  white-space:pre-wrap;
+  font-family:monospace;
+}
+.meditrust-admin [hidden]{display:none !important;}
+.meditrust-admin label{display:block;margin:12px 0 4px;font-weight:600;}
+@media (max-width:782px){
+  .meditrust-columns{flex-direction:column;}
+}

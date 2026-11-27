@@ -1,0 +1,146 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Meditrust Reviews 1.0.0\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Domain: meditrust-reviews\n"
+
+msgid "Meditrust"
+msgstr "Meditrust"
+
+msgid "Settings"
+msgstr "Paramètres"
+
+msgid "When an order reaches the status chosen in the Meditrust settings, this site sends the customer’s name, email address, phone number, city, postcode, country, language and order date to Meditrust (meditrust.io) so that Meditrust can send them a satisfaction survey and invite them to leave a review."
+msgstr "Quand une commande atteint le statut choisi dans les réglages Meditrust, ce site envoie à Meditrust (meditrust.io) le nom, l’adresse e-mail, le numéro de téléphone, la ville, le code postal, le pays, la langue du client et la date de commande, afin que Meditrust lui envoie un questionnaire de satisfaction et l’invite à laisser un avis."
+
+#, php-format
+msgid "Meditrust privacy policy: %s"
+msgstr "Politique de confidentialité de Meditrust : %s"
+
+msgid "Key saved successfully"
+msgstr "Clé enregistrée avec succès"
+
+msgid "Invalid key…"
+msgstr "Clé invalide…"
+
+msgid "Meditrust account connected!"
+msgstr "Compte Meditrust connecté !"
+
+msgid "Settings saved"
+msgstr "Paramètres enregistrés"
+
+msgid "Please wait…"
+msgstr "Veuillez patienter…"
+
+msgid "Code copied!"
+msgstr "Code copié !"
+
+msgid "You are not allowed to do this."
+msgstr "Vous n’avez pas le droit de faire cela."
+
+msgid "Server error"
+msgstr "Erreur du serveur"
+
+msgid "Meditrust Private Key"
+msgstr "Clé privée Meditrust"
+
+msgid "Save"
+msgstr "Enregistrer"
+
+msgid "Connect your site to Meditrust"
+msgstr "Connectez votre site à Meditrust"
+
+msgid "To activate all Meditrust features (review collection, automation…), connect your site with your private key."
+msgstr "Pour activer toutes les fonctionnalités Meditrust (collecte d’avis, automatisation…), connectez votre site avec votre clé privée."
+
+msgid "How to display your Google review on your website"
+msgstr "Comment afficher vos avis Google sur votre site web"
+
+msgid "Connect your Meditrust account first in the Settings tab."
+msgstr "Connectez d’abord votre compte Meditrust dans l’onglet Paramètres."
+
+msgid "Language"
+msgstr "Langue"
+
+msgid "Original language"
+msgstr "Langue d'origine"
+
+msgid "English"
+msgstr "Anglais"
+
+msgid "Number of reviews"
+msgstr "Nombre d'avis"
+
+msgid "Code to copy"
+msgstr "Code à copier"
+
+msgid "Copy code"
+msgstr "Copier le code"
+
+msgid "Preview"
+msgstr "Aperçu"
+
+msgid "Change key"
+msgstr "Modifier la clé"
+
+msgid "No active connection. Please enter your Meditrust private key."
+msgstr "Aucune connexion active. Veuillez renseigner votre clé privée Meditrust."
+
+msgid "Don’t have an account yet?"
+msgstr "Vous n’avez pas encore de compte ?"
+
+msgid "Create a Meditrust account (FR)"
+msgstr "Créer un compte Meditrust (FR)"
+
+msgid "Sign up in English"
+msgstr "S’inscrire en anglais"
+
+msgid "How to retrieve your key?"
+msgstr "Comment récupérer votre clé ?"
+
+msgid "Log in to your account here."
+msgstr "Connectez-vous à votre compte ici."
+
+msgid "Go to \"Account Settings\"."
+msgstr "Rendez-vous dans « Réglages du compte »."
+
+msgid "Copy your private key."
+msgstr "Copiez votre clé privée."
+
+msgid "Survey dispatch settings"
+msgstr "Paramètres d’envoi du questionnaire"
+
+msgid "WooCommerce is not installed. This plugin will only display your Google reviews and cannot collect them automatically."
+msgstr "WooCommerce n'est pas installé. Cette extension affichera uniquement vos avis Google et ne pourra pas les collecter automatiquement."
+
+msgid "Select the WooCommerce order status that will automatically send your satisfaction survey to customers."
+msgstr "Sélectionnez l’état de commande WooCommerce qui déclenchera l’envoi automatique de votre questionnaire de satisfaction à vos clients."
+
+#, php-format
+msgid "Survey sent when status: %s"
+msgstr "Questionnaire envoyé à l’état : %s"
+
+msgid "When the order is set to:"
+msgstr "Quand la commande passe à l’état :"
+
+msgid "Never (surveys off)"
+msgstr "Jamais (questionnaires désactivés)"
+
+msgid "Save Changes"
+msgstr "Enregistrer les modifications"
+
+msgid "Preview your survey"
+msgstr "Aperçu de votre questionnaire"
+
+msgid "You can customize the look and questions of your survey from your Meditrust space."
+msgstr "Vous pouvez personnaliser l’apparence et les questions de votre questionnaire depuis votre espace Meditrust."
+
+msgid "Customize my survey on Meditrust"
+msgstr "Personnaliser mon questionnaire sur Meditrust"
+
+msgid "Send a satisfaction survey after each WooCommerce order and show your Google reviews on your site with Meditrust."
+msgstr "Envoyez un questionnaire de satisfaction après chaque commande WooCommerce et affichez vos avis Google sur votre site avec Meditrust."
